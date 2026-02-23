@@ -1,13 +1,4 @@
 body {
-    /*
-    font-family: Arial;
-    text-align: center;
-    background-image: url("wordleBg.jpg");
-    background-size: cover;  
-    display: flex;
-    flex-direction: column;   
-    align-items: center;      
-    min-height: 100vh; */
     margin: 0;
     font-family: Arial;
     text-align: center;
@@ -24,6 +15,12 @@ body {
     justify-content: center;
 
     min-height: 100vh;
+}
+
+@media(max-width: 768px){
+    body{
+        background-position: center 30%;
+    }
 }
 
 h1 {
@@ -85,5 +82,3 @@ h1 {
     font-size: 2em;
     background-color: rgb(187, 21, 129);
 }
-
- 
